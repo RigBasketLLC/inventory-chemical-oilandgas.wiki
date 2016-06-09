@@ -1,0 +1,5 @@
+Welcome to the inventory-chemical-oilandgas wiki!
+<h2> Chemical Inventory Progress </h2>
+<h3>Status Update:6/9/2015</h3> 
+<p> Khizer is currently working on creating a sample database in SQL server with the data provided by Ali Hasan Raza for chemical inventory. So far he has been able to download Microsoft SQL Server 2014 and is currently massaging the dataset to clean it up for further querying and filtration. He has downloaded Microsoft Power BI and the goal is to complete at minimum the dataset clean-up by Sunday the 12th of June 2016.</p>
+<p> Ali has applied to TechStars and we need to prepare a video to showcase our product. As of this day, we have two demos ready. First one is a simple Wordpress website which uses WooCommerce advanced notifications to show how we plan to synchronize the field, the warehouse and suppliers for oilfield inventory management. The second demo is a front-end system prepared by SNSEPro which shows how inventory will be managed in the field where multiple locations can be added</p>
